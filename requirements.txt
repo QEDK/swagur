@@ -1,6 +1,6 @@
 aniso8601==7.0.0
 asgiref==3.3.1
-certifi==2020.12.5
+certifi==2024.7.4
 chardet==4.0.0
 Django==3.1.6
 gql==2.0.0
