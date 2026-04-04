@@ -13,6 +13,6 @@ pytz==2021.1
 requests==2.25.1
 Rx==1.6.1
 six==1.15.0
-sqlparse==0.4.1
+sqlparse==0.5.4
 urllib3==1.26.3
 whitenoise==5.2.0
